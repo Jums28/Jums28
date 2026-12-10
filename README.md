@@ -1,16 +1,26 @@
-## Hi there 👋
+# Olá, eu sou a Juliana Marques 👋
 
-<!--
-**Jums28/Jums28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cientista de Dados** formada pela EBAC (Profissão: Cientista de Dados), com curso livre de Inteligência Artificial. Moro em Manaus-AM e busco minha primeira oportunidade como **Cientista de Dados** ou **Analista de Dados**, em vagas remotas, híbridas ou presenciais.
 
-Here are some ideas to get you started:
+Gosto de transformar dados em respostas para perguntas de negócio: da limpeza e análise exploratória até modelos de Machine Learning e dashboards.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Ferramentas
+
+- **Linguagens e dados:** Python · SQL · Pandas · NumPy
+- **Machine Learning e estatística:** Scikit-learn · SciPy · Statsmodels · testes de hipóteses
+- **Visualização e BI:** Power BI · Looker Studio · Matplotlib · Seaborn
+- **Outros:** Jupyter Notebook · Git e GitHub
+
+## 📂 Projetos em destaque
+
+| Projeto | O que faz | Técnicas |
+|---|---|---|
+| [Classificação da Qualidade de Vinhos](https://github.com/Jums28/Classificacao-Qualidade-Vinhos) | Projeto final EBAC × Semantix: prevê a nota de qualidade de vinhos tintos a partir de análises de laboratório | Random Forest, Random Search, validação cruzada agrupada |
+| [Previsão de Score de Crédito](https://github.com/Jums28/projeto-credit-score-ml) | Classifica clientes em score High, Average ou Low | EDA, SMOTE, Naive Bayes, Árvore de Decisão |
+| [Análise de Supermercado](https://github.com/Jums28/analise-supermercado) | Análise estatística e visualização interativa de produtos de supermercado | Estatística descritiva, visualização |
+| [Regressão Linear: Aluguel](https://github.com/Jums28/Regressao-Linear-Aluguel) | Prevê o valor de aluguel de imóveis | Regressão linear simples e múltipla |
+| [Efetividade de Duas Estratégias de Ensino](https://github.com/Jums28/Efetividade-de-Duas-Estrategias-de-Ensino) | Compara o desempenho de alunos em dois métodos de ensino | Teste Z de hipóteses |
+
+## 📫 Contato
+
+[LinkedIn](https://www.linkedin.com/in/juliana-marques-564890322) · julianamarquessantos1@gmail.com
